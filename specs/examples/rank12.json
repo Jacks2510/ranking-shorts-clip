@@ -1,0 +1,132 @@
+{
+ "source": "inbox/rank12/o1.mp4",
+ "title": [
+  [
+   [
+    "Ranking Cutest",
+    "white"
+   ]
+  ],
+  [
+   [
+    "Baby Responses",
+    "#7EC8FF"
+   ]
+  ]
+ ],
+ "title_size": 84,
+ "slots": 6,
+ "num_size": 70,
+ "label_size": 40,
+ "list_top": 40,
+ "list_step": 135,
+ "lufs": -14,
+ "out": "exports/rank/rank12-cutest-baby-responses_v1.mp4",
+ "clips": [
+  {
+   "src": "inbox/rank12/o1.mp4",
+   "slot": 6,
+   "label": "Gravity said no 💀",
+   "in": 0,
+   "out": 3.55,
+   "crop_w": 1080,
+   "crop_h": 1920,
+   "crop_x": 0,
+   "marker": {
+    "x": 520,
+    "y": 700,
+    "from": "br",
+    "to_t": 1.8
+   }
+  },
+  {
+   "src": "inbox/rank12/c7.mp4",
+   "slot": 5,
+   "label": "Called dad by his NAME 😭",
+   "in": 0,
+   "out": 4.6,
+   "crop_w": 1080,
+   "crop_h": 1920,
+   "crop_x": 0,
+   "pre_vf": "delogo=x=350:y=345:w=260:h=120",
+   "voice": "Dad got demoted.",
+   "voice_at": 3.35
+  },
+  {
+   "src": "inbox/rank12/c3.mp4",
+   "slot": 4,
+   "label": "Basketball > Dada 🏀",
+   "in": 1.5,
+   "out": 9.4,
+   "crop_w": 1080,
+   "crop_h": 1290,
+   "crop_x": 0,
+   "voice": "Dad lost to a basketball.",
+   "voice_at": 6.6
+  },
+  {
+   "src": "inbox/rank12/c5.mp4",
+   "slot": 3,
+   "label": "Which one is papa?? 😵",
+   "in": 0.5,
+   "out": 8.5,
+   "crop_w": 720,
+   "crop_h": 1280,
+   "crop_x": 0,
+   "pre_vf": "delogo=x=270:y=1022:w=180:h=52",
+   "voice": "Wait, there's two of them?!",
+   "voice_at": 5.4
+  },
+  {
+   "src": "inbox/rank12/c2.mp4",
+   "slot": 2,
+   "label": "Mom wasn't ready 💔",
+   "in": 3.5,
+   "out": 9.8,
+   "crop_w": 1080,
+   "crop_h": 1920,
+   "crop_x": 0,
+   "pre_vf": "delogo=x=180:y=1205:w=720:h=125",
+   "voice": "Mom's crying in the car later.",
+   "voice_at": 3.9
+  },
+  {
+   "src": "inbox/rank12/c1.mp4",
+   "slot": 1,
+   "label": "Daddy's name is... ALEC 😂",
+   "in": 0,
+   "out": 5.05,
+   "crop_w": 720,
+   "crop_h": 1280,
+   "crop_x": 0,
+   "pre_vf": "delogo=x=60:y=710:w=600:h=215"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "i_got_this.wav",
+   "at": 0.0,
+   "gain": 0.8
+  },
+  {
+   "file": "pack_vine_boom.wav",
+   "at": 3.05,
+   "gain": 1.0
+  },
+  {
+   "file": "huh.wav",
+   "at": 9.6,
+   "gain": 0.6
+  },
+  {
+   "file": "oof.wav",
+   "at": 26.8,
+   "gain": 0.7
+  },
+  {
+   "file": "pack_vine_boom.wav",
+   "at": 33.9,
+   "gain": 1.0
+  }
+ ]
+}

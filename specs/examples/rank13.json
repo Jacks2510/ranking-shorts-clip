@@ -1,0 +1,102 @@
+{
+ "source": "inbox/rank13/camel.mp4",
+ "title": [
+  [
+   [
+    "Ranking Craziest",
+    "white"
+   ]
+  ],
+  [
+   [
+    "Animal Sounds",
+    "#FFB347"
+   ]
+  ]
+ ],
+ "title_size": 84,
+ "slots": 6,
+ "num_size": 70,
+ "label_size": 40,
+ "list_top": 40,
+ "list_step": 135,
+ "lufs": -14,
+ "out": "exports/rank/rank13-craziest-animal-sounds_v1.mp4",
+ "clips": [
+  {
+   "src": "inbox/rank13/camel.mp4",
+   "slot": 1,
+   "label": "Camel lost it 🐪",
+   "in": 0,
+   "out": 6.1,
+   "crop_w": 720,
+   "crop_h": 1020,
+   "crop_x": 0,
+   "crop_y": 260
+  },
+  {
+   "src": "inbox/rank13/tiger.mp4",
+   "slot": 6,
+   "label": "Too loud for the mic 🐅",
+   "in": 1.0,
+   "out": 5.5,
+   "crop_w": 720,
+   "crop_h": 485,
+   "crop_x": 0,
+   "crop_y": 395,
+   "voice": "Even the mic gave up.",
+   "voice_at": 3.0
+  },
+  {
+   "src": "inbox/rank13/seal.mp4",
+   "slot": 5,
+   "label": "Fart or sneeze?? 🦭",
+   "in": 0.8,
+   "out": 5.6,
+   "crop_w": 1080,
+   "crop_h": 1360,
+   "crop_x": 0,
+   "crop_y": 560,
+   "voice": "Wrong end, bro.",
+   "voice_at": 4.55
+  },
+  {
+   "src": "inbox/rank13/frenchie.mp4",
+   "slot": 4,
+   "label": "He said I love you 🥹",
+   "in": 0.8,
+   "out": 6.0,
+   "crop_w": 1080,
+   "crop_h": 1920,
+   "crop_x": 0,
+   "crop_y": 0,
+   "voice": "More romantic than me.",
+   "voice_at": 2.5
+  },
+  {
+   "src": "inbox/rank13/shoebill_full.mp4",
+   "slot": 3,
+   "label": "Machine gun bird 💀",
+   "in": 16.5,
+   "out": 21.0,
+   "crop_w": 576,
+   "crop_h": 1024,
+   "crop_x": 0,
+   "crop_y": 0,
+   "pre_vf": "delogo=x=262:y=832:w=56:h=50"
+  },
+  {
+   "src": "inbox/rank13/husky.mp4",
+   "slot": 2,
+   "label": "Screaming welcome home 😭",
+   "in": 1.5,
+   "out": 7.0,
+   "crop_w": 1080,
+   "crop_h": 1420,
+   "crop_x": 0,
+   "crop_y": 500,
+   "pre_vf": "delogo=x=315:y=1020:w=480:h=125:enable='between(t,0.4,3.7)',delogo=x=90:y=1250:w=930:h=110:enable='between(t,3.0,5.6)'"
+  }
+ ],
+ "sfx": []
+}

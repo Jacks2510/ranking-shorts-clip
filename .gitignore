@@ -1,0 +1,8 @@
+inbox/*
+!inbox/.gitkeep
+exports/*
+!exports/.gitkeep
+assets/voice_cache/
+.env
+*.env
+__pycache__/
